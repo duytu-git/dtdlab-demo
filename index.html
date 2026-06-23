@@ -4,18 +4,90 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DTDLab Demo</title>
+  <!-- theme.js must load before paint to prevent flash of wrong theme -->
+  <script src="theme.js"></script>
   <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 60px auto; padding: 0 20px; color: #222; }
-    h1 { font-size: 2rem; margin-bottom: 8px; }
-    p  { color: #555; }
+    /* Light theme (default) */
+    :root {
+      --bg: #ffffff;
+      --fg: #222222;
+      --muted: #555555;
+      --border: #dddddd;
+      --link: #0066cc;
+      --link-hover-bg: #f4f8ff;
+      --btn-bg: #f0f0f0;
+      --btn-fg: #333333;
+    }
+
+    /* Dark theme */
+    html.dark {
+      --bg: #1a1a2e;
+      --fg: #e0e0e0;
+      --muted: #aaaaaa;
+      --border: #444466;
+      --link: #66aaff;
+      --link-hover-bg: #252545;
+      --btn-bg: #2a2a4a;
+      --btn-fg: #e0e0e0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: sans-serif;
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+      background: var(--bg);
+      color: var(--fg);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    h1 { font-size: 2rem; margin: 0; }
+
+    p { color: var(--muted); }
+
     ul { margin-top: 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    li a { display: block; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;
-           text-decoration: none; color: #0066cc; font-weight: 500; }
-    li a:hover { background: #f4f8ff; border-color: #0066cc; }
+
+    li a {
+      display: block;
+      padding: 14px 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--link);
+      font-weight: 500;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    li a:hover { background: var(--link-hover-bg); border-color: var(--link); }
+
+    #theme-toggle {
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--btn-bg);
+      color: var(--btn-fg);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.15s;
+    }
+
+    #theme-toggle:hover { opacity: 0.85; }
   </style>
 </head>
 <body>
-  <h1>DTDLab Demo</h1>
+  <header>
+    <h1>DTDLab Demo</h1>
+    <button id="theme-toggle">🌙 Dark mode</button>
+  </header>
   <p>Chọn luồng cần test:</p>
   <ul id="flow-list">
     <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
