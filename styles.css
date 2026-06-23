@@ -1,0 +1,207 @@
+/* ===== Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f7f9fc;
+  color: #222;
+}
+
+/* ===== Pricing Section ===== */
+.pricing {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.pricing__heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.pricing__subheading {
+  font-size: 1.05rem;
+  color: #666;
+  margin-bottom: 48px;
+}
+
+/* ===== Grid ===== */
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+/* ===== Card ===== */
+.pricing__card {
+  background: #fff;
+  border: 2px solid #e8ecf0;
+  border-radius: 16px;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.pricing__card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.10);
+  transform: translateY(-3px);
+}
+
+/* Pro card — highlighted */
+.pricing__card--popular {
+  border-color: #4f46e5;
+  box-shadow: 0 8px 40px rgba(79, 70, 229, 0.18);
+  transform: scale(1.04);
+  position: relative;
+}
+
+.pricing__card--popular:hover {
+  box-shadow: 0 12px 48px rgba(79, 70, 229, 0.25);
+  transform: scale(1.04) translateY(-3px);
+}
+
+/* ===== Badge ===== */
+.pricing__badge {
+  display: inline-block;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 999px;
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* ===== Card header ===== */
+.pricing__plan {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.pricing__price {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  line-height: 1;
+}
+
+.pricing__amount {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #111;
+}
+
+.pricing__card--popular .pricing__amount {
+  color: #4f46e5;
+}
+
+.pricing__currency {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #555;
+  padding-bottom: 6px;
+}
+
+.pricing__period {
+  font-size: 0.9rem;
+  color: #888;
+  padding-bottom: 6px;
+}
+
+/* ===== Feature list ===== */
+.pricing__features {
+  list-style: none;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.pricing__features li {
+  font-size: 0.92rem;
+  color: #444;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.pricing__features li::before {
+  content: '✓';
+  color: #22c55e;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.pricing__card--popular .pricing__features li::before {
+  color: #4f46e5;
+}
+
+/* ===== CTA button ===== */
+.pricing__btn {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid #d1d5db;
+  background: transparent;
+  color: #374151;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.pricing__btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.pricing__card--popular .pricing__btn {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #fff;
+}
+
+.pricing__card--popular .pricing__btn:hover {
+  background: #4338ca;
+  border-color: #4338ca;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .pricing__card--popular {
+    transform: none;
+  }
+
+  .pricing__card--popular:hover {
+    transform: translateY(-3px);
+  }
+}

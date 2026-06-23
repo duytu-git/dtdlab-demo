@@ -4,21 +4,101 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DTDLab Demo</title>
+  <link rel="stylesheet" href="styles.css" />
   <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 60px auto; padding: 0 20px; color: #222; }
-    h1 { font-size: 2rem; margin-bottom: 8px; }
-    p  { color: #555; }
-    ul { margin-top: 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    li a { display: block; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;
+    .legacy-nav {
+      font-family: sans-serif;
+      max-width: 800px;
+      margin: 60px auto 0;
+      padding: 0 20px;
+      color: #222;
+    }
+    .legacy-nav h1 { font-size: 2rem; margin-bottom: 8px; }
+    .legacy-nav p  { color: #555; }
+    .legacy-nav ul { margin-top: 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .legacy-nav li a { display: block; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;
            text-decoration: none; color: #0066cc; font-weight: 500; }
-    li a:hover { background: #f4f8ff; border-color: #0066cc; }
+    .legacy-nav li a:hover { background: #f4f8ff; border-color: #0066cc; }
   </style>
 </head>
 <body>
-  <h1>DTDLab Demo</h1>
-  <p>Chọn luồng cần test:</p>
-  <ul id="flow-list">
-    <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
-  </ul>
+
+  <div class="legacy-nav">
+    <h1>DTDLab Demo</h1>
+    <p>Chọn luồng cần test:</p>
+    <ul id="flow-list">
+      <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
+    </ul>
+  </div>
+
+  <!-- PTAT-125: Pricing Table Section -->
+  <section class="pricing" id="pricing">
+    <h2 class="pricing__heading">Bảng giá dịch vụ</h2>
+    <p class="pricing__subheading">Chọn gói phù hợp với nhu cầu của bạn — nâng cấp bất cứ lúc nào.</p>
+
+    <div class="pricing__grid">
+
+      <!-- Free Plan -->
+      <div class="pricing__card">
+        <div class="pricing__plan">Free</div>
+        <div class="pricing__price">
+          <span class="pricing__currency">$</span>
+          <span class="pricing__amount">0</span>
+          <span class="pricing__period">/ tháng</span>
+        </div>
+        <ul class="pricing__features">
+          <li>Truy cập cơ bản DTDLab AI</li>
+          <li>50 lượt gọi API / ngày</li>
+          <li>1 dự án</li>
+          <li>Hỗ trợ cộng đồng</li>
+          <li>Dashboard thống kê đơn giản</li>
+        </ul>
+        <a href="#" class="pricing__btn">Choose plan</a>
+      </div>
+
+      <!-- Pro Plan (highlighted) -->
+      <div class="pricing__card pricing__card--popular">
+        <span class="pricing__badge">⭐ Popular</span>
+        <div class="pricing__plan">Pro</div>
+        <div class="pricing__price">
+          <span class="pricing__currency">$</span>
+          <span class="pricing__amount">29</span>
+          <span class="pricing__period">/ tháng</span>
+        </div>
+        <ul class="pricing__features">
+          <li>Toàn bộ tính năng Free</li>
+          <li>10.000 lượt gọi API / ngày</li>
+          <li>Không giới hạn dự án</li>
+          <li>Hỗ trợ ưu tiên (email)</li>
+          <li>Analytics nâng cao</li>
+          <li>Tích hợp Webhook & Slack</li>
+          <li>SLA 99.9% uptime</li>
+        </ul>
+        <a href="#" class="pricing__btn">Choose plan</a>
+      </div>
+
+      <!-- Enterprise Plan -->
+      <div class="pricing__card">
+        <div class="pricing__plan">Enterprise</div>
+        <div class="pricing__price">
+          <span class="pricing__currency">$</span>
+          <span class="pricing__amount">99</span>
+          <span class="pricing__period">/ tháng</span>
+        </div>
+        <ul class="pricing__features">
+          <li>Toàn bộ tính năng Pro</li>
+          <li>Không giới hạn lượt gọi API</li>
+          <li>SSO & quản lý đội nhóm</li>
+          <li>Hỗ trợ 24/7 (dedicated CSM)</li>
+          <li>Custom model fine-tuning</li>
+          <li>On-premise deployment</li>
+          <li>SLA 99.99% uptime</li>
+        </ul>
+        <a href="#" class="pricing__btn">Choose plan</a>
+      </div>
+
+    </div>
+  </section>
+
 </body>
 </html>
