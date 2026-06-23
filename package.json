@@ -1,0 +1,12 @@
+{
+  "name": "dtdlab-demo",
+  "version": "1.0.0",
+  "description": "DTDLab demo flows — HTML static pages and upload server",
+  "scripts": {
+    "start": "node upload-server.js",
+    "test": "node test/upload.test.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
