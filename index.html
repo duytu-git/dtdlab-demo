@@ -3,22 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DTDLab Demo</title>
-  <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 60px auto; padding: 0 20px; color: #222; }
-    h1 { font-size: 2rem; margin-bottom: 8px; }
-    p  { color: #555; }
-    ul { margin-top: 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    li a { display: block; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;
-           text-decoration: none; color: #0066cc; font-weight: 500; }
-    li a:hover { background: #f4f8ff; border-color: #0066cc; }
-  </style>
+  <title>DTDLab — AI Platform</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>DTDLab Demo</h1>
-  <p>Chọn luồng cần test:</p>
-  <ul id="flow-list">
-    <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
-  </ul>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero__content">
+      <span class="hero__badge">AI-Powered Platform</span>
+      <h1 class="hero__headline">
+        Tự động hoá thông minh<br />với <span class="hero__highlight">DTDLab AI</span>
+      </h1>
+      <p class="hero__sub">
+        Nền tảng AI giúp doanh nghiệp tự động hoá quy trình,
+        tăng năng suất và ra quyết định nhanh hơn dựa trên dữ liệu thực.
+      </p>
+      <div class="hero__actions">
+        <a href="#" class="btn btn--primary">Try it free</a>
+        <a href="#" class="btn btn--secondary">Get Started →</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__mockup">
+        <div class="mockup__bar">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="mockup__screen">
+          <div class="mockup__line mockup__line--wide"></div>
+          <div class="mockup__line mockup__line--med"></div>
+          <div class="mockup__line mockup__line--short"></div>
+          <div class="mockup__chart">
+            <div class="chart__bar" style="height:40%"></div>
+            <div class="chart__bar" style="height:65%"></div>
+            <div class="chart__bar" style="height:50%"></div>
+            <div class="chart__bar" style="height:80%"></div>
+            <div class="chart__bar" style="height:60%"></div>
+            <div class="chart__bar" style="height:90%"></div>
+          </div>
+          <div class="mockup__line mockup__line--med"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo Links -->
+  <main class="main">
+    <h2 class="main__title">Demo Flows</h2>
+    <ul class="flow-list" id="flow-list">
+      <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
+    </ul>
+  </main>
+
 </body>
 </html>
