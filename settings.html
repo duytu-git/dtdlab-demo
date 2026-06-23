@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings — DTDLab Demo</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- theme.js must load before paint to prevent flash of wrong theme -->
+  <script src="theme.js"></script>
+</head>
+<body>
+  <button class="theme-toggle" id="theme-toggle" aria-label="Chuyển giao diện sáng/tối">🌙 Dark mode</button>
+
+  <header class="page-header">
+    <a href="index.html">← Trang chủ</a>
+    <h1>⚙️ Settings</h1>
+  </header>
+
+  <section class="settings-section">
+    <h2>Appearance</h2>
+
+    <div class="setting-row">
+      <div class="setting-info">
+        <span class="setting-label">Dark mode</span>
+        <span class="setting-desc">Chuyển giao diện sang nền tối — áp dụng toàn site</span>
+      </div>
+      <div class="toggle-wrapper">
+        <span class="toggle-state-label" id="dark-mode-state">Off</span>
+        <label class="toggle" aria-label="Toggle dark mode">
+          <input type="checkbox" id="dark-mode-toggle" />
+          <span class="toggle-track"></span>
+        </label>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
