@@ -1,0 +1,169 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Site Header ── */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 64px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  z-index: 1000;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .06);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  text-decoration: none;
+  letter-spacing: -.5px;
+  white-space: nowrap;
+}
+
+/* Nav */
+.nav { flex: 1; }
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 4px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #374151;
+  font-size: .95rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background .15s, color .15s;
+}
+
+.nav-links a:hover {
+  background: #f1f5f9;
+  color: #2563eb;
+}
+
+/* CTA button */
+.cta-btn {
+  text-decoration: none;
+  background: #2563eb;
+  color: #fff;
+  font-size: .9rem;
+  font-weight: 600;
+  padding: 9px 20px;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background .15s;
+  margin-left: auto;
+}
+
+.cta-btn:hover { background: #1d4ed8; }
+
+/* Hamburger button */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  padding: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.hamburger span {
+  display: block;
+  height: 2px;
+  background: #374151;
+  border-radius: 2px;
+  transition: transform .25s, opacity .25s;
+}
+
+/* ── Body & Sections ── */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #222;
+  background: #fafafa;
+}
+
+main { padding-top: 80px; }
+
+.section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 20px;
+}
+
+.section h1 { font-size: 2rem; margin-bottom: 12px; }
+.section h2 { font-size: 1.5rem; margin-bottom: 12px; }
+.section p  { color: #555; line-height: 1.6; }
+
+#flow-list {
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#flow-list li a {
+  display: block;
+  padding: 14px 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #0066cc;
+  font-weight: 500;
+}
+
+#flow-list li a:hover {
+  background: #f4f8ff;
+  border-color: #0066cc;
+}
+
+/* ── Responsive — mobile hamburger menu ── */
+@media (max-width: 768px) {
+  .hamburger { display: flex; }
+  .cta-btn   { display: none; }
+
+  /* nav slides down from header on mobile */
+  .nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+  }
+
+  .nav.open { display: block; }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-links a {
+    padding: 12px 24px;
+    border-radius: 0;
+  }
+}
