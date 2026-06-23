@@ -4,21 +4,60 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DTDLab Demo</title>
-  <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 60px auto; padding: 0 20px; color: #222; }
-    h1 { font-size: 2rem; margin-bottom: 8px; }
-    p  { color: #555; }
-    ul { margin-top: 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    li a { display: block; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;
-           text-decoration: none; color: #0066cc; font-weight: 500; }
-    li a:hover { background: #f4f8ff; border-color: #0066cc; }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>DTDLab Demo</h1>
-  <p>Chọn luồng cần test:</p>
-  <ul id="flow-list">
-    <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
-  </ul>
+
+  <!-- Header -->
+  <header class="site-header">
+    <h1>DTDLab Demo</h1>
+    <p>Chọn luồng cần test:</p>
+    <ul class="flow-list" id="flow-list">
+      <li><a href="flows/">📁 flows/ — (chưa có demo nào)</a></li>
+    </ul>
+  </header>
+
+  <!-- Features section: 3 tính năng nổi bật -->
+  <section class="features" id="features">
+    <div class="features__inner">
+      <h2 class="features__heading">Tính năng nổi bật</h2>
+      <p class="features__subheading">Những gì làm nên sự khác biệt của DTDLab AI</p>
+
+      <div class="features__grid">
+
+        <!-- Card 1: AI thông minh -->
+        <article class="feature-card">
+          <div class="feature-card__icon">🤖</div>
+          <h3 class="feature-card__title">AI thông minh</h3>
+          <p class="feature-card__desc">
+            Mô hình ngôn ngữ tiên tiến tự học và thích nghi với từng tác vụ,
+            mang lại kết quả chính xác và ngữ cảnh phù hợp.
+          </p>
+        </article>
+
+        <!-- Card 2: Tích hợp dễ dàng -->
+        <article class="feature-card">
+          <div class="feature-card__icon">🔌</div>
+          <h3 class="feature-card__title">Tích hợp dễ dàng</h3>
+          <p class="feature-card__desc">
+            API đơn giản, SDK đa nền tảng — kết nối vào hệ thống hiện có
+            chỉ trong vài phút mà không cần cấu hình phức tạp.
+          </p>
+        </article>
+
+        <!-- Card 3: Bảo mật cao -->
+        <article class="feature-card">
+          <div class="feature-card__icon">🔒</div>
+          <h3 class="feature-card__title">Bảo mật cao</h3>
+          <p class="feature-card__desc">
+            Dữ liệu được mã hoá đầu cuối, tuân thủ chuẩn SOC 2 và GDPR,
+            đảm bảo an toàn tuyệt đối cho mọi thông tin doanh nghiệp.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
 </body>
 </html>
